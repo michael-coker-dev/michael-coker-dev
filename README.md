@@ -29,7 +29,7 @@ A multi-page cryptocurrency exchange UI prototype covering market views, wallet 
 A responsive banking-style dashboard concept exploring account summaries, deposit and transfer screens, cards, and statements.
 
 - [Live demo](https://michael-coker-dev.github.io/banking/)
-- [Case study](https://michael-coker-dev/michael-coker-portfolio/fund-grow.html)
+- [Case study](https://michael-coker-dev.github.io/michael-coker-portfolio/fund-grow.html)
 - [Source code](https://github.com/michael-coker-dev/banking)
 
 *Demonstration project only — not a real bank or payment platform.*
