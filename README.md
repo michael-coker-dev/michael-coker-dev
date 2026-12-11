@@ -1,45 +1,53 @@
-# Hi, I'm Michael Coker 👋
+# Michael Coker
 
 **Web Developer & Designer** · Nigeria
 
-I build responsive websites and thoughtful digital experiences — combining clean interfaces, practical front-end development, and a focus on usability.
+I build responsive websites and practical web interfaces with a focus on clear layouts, accessible interactions, and maintainable front-end code.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-76a7ff?style=for-the-badge)](https://michael-coker-dev.github.io/michael-coker-portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/michael-coker-dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2457c5?style=for-the-badge)](https://michael-coker-dev.github.io/michael-coker-portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-14213d?style=for-the-badge&logo=github)](https://github.com/michael-coker-dev)
 
-## What I work with
+## Skills and tools
 
-- **Front end:** HTML, CSS, JavaScript
-- **Interface work:** Responsive layouts, UI design, interaction design
-- **Backend integrations:** Firebase, Supabase
-- **Currently improving:** JavaScript engineering, application architecture, and deployment workflows
+- **Front end:** HTML5, CSS3, JavaScript
+- **UI implementation:** Responsive layouts, interaction design, mobile navigation
+- **Backend integration experience:** Firebase, Supabase
+- **Workflow:** Git, GitHub, GitHub Pages
 
 ## Selected projects
 
-### [EXNYA — Crypto Exchange UI](https://github.com/michael-coker-dev/EXNya)
-A multi-page exchange interface prototype with market views, account screens, and a dark/light theme. This is a UI prototype, not a live exchange or financial service.
+### EXNYA — Crypto Exchange Interface
+A multi-page cryptocurrency exchange UI prototype covering market views, wallet screens, swaps, and account settings.
 
-### [Fund Grow — Banking Interface](https://github.com/michael-coker-dev/banking)
-A financial dashboard concept exploring account summaries, transaction views, and responsive interface design. This is a demonstration project, not a real bank or payment platform.
+- [Live demo](https://michael-coker-dev.github.io/EXNya/)
+- [Case study](https://michael-coker-dev.github.io/michael-coker-portfolio/exnya.html)
+- [Source code](https://github.com/michael-coker-dev/EXNya)
 
-### More front-end practice
+*Prototype only — not a live exchange or financial service.*
 
-- [Interface Practice Lab](https://michael-coker-dev.github.io/cobra/) — Mixlr-inspired and SQI-inspired static page recreations.
-- [Marketplace UI Studies](https://michael-coker-dev.github.io/scaling-potato/) — three static marketplace information-page exercises.
+### Fund Grow — Banking Dashboard Interface
+A responsive banking-style dashboard concept exploring account summaries, deposit and transfer screens, cards, and statements.
+
+- [Live demo](https://michael-coker-dev.github.io/banking/)
+- [Case study](https://michael-coker-dev/michael-coker-portfolio/fund-grow.html)
+- [Source code](https://github.com/michael-coker-dev/banking)
+
+*Demonstration project only — not a real bank or payment platform.*
+
+## Additional practice
+
+- [Interface Practice Lab](https://michael-coker-dev.github.io/cobra/) — independent static page recreation exercises.
+- [Marketplace UI Studies](https://michael-coker-dev.github.io/scaling-potato/) — static marketplace information-page exercises.
 
 These are learning exercises, not official brand websites or commissioned client work.
 
-## What I'm open to
+## Open to
 
+- Junior front-end developer opportunities
 - Website design and development projects
-- Front-end development opportunities
-- UI implementation and interface improvements
+- UI implementation and responsive improvements
 - Freelance collaborations
 
-## Let's connect
+## Contact
 
-Have a project or an idea you'd like to discuss? Reach out through [my GitHub profile](https://github.com/michael-coker-dev) or explore [my portfolio](https://michael-coker-dev.github.io/michael-coker-portfolio/).
-
----
-
-*Learning, building, and improving one project at a time.*
+For project enquiries, visit [my portfolio](https://michael-coker-dev.github.io/michael-coker-portfolio/) and use the contact links there.
